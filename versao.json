@@ -1,0 +1,5 @@
+{
+  "versao_atual": "1.0.0",
+  "link_download": "https://github.com/maxfiau/oficina-updates/releases/download/v1.0.1/OficinaMecanica.exe",
+  "novidades": "- Implementação do módulo de atualizações automáticas\n- Otimização do banco de dados\n- Nova segurança da licença ativada!"
+}
